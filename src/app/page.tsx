@@ -11,7 +11,7 @@ export default function Home() {
           Pedro Ladeira
         </h1>
         <p className="mt-4 max-w-xl text-lg text-muted">
-          Desenvolvedor fullstack e analista de dados, com experiência em desenvolvimento web, 
+          Desenvolvedor fullstack e analista de dados
         </p>
       </section>
 
@@ -34,7 +34,19 @@ export default function Home() {
               Sobre
             </h2>
             <p className="text-sm leading-relaxed text-foreground">
-              Programador por hobbie desde 2016, desenvolvi meus primeiros projetos ainda com dez anos de idade.
+              Programador desde 2016, desenvolvi meus primeiros projetos ainda aos dez anos de idade. Neste período, 
+              aprendendi os fundamentos da Ciência da Computação e me descobri minha paixão pela área.
+            </p>
+
+            <p className="mt-4 text-sm leading-relaxed text-foreground">
+              Ao longo da minha trajetória, participei de diversos projetos em equipe, sobretudo de desenvolvimento de 
+              jogos. Busquei me aprimorar também realizando cursos online, como CS50, da Harvard, além do estudo contínuo 
+              da documentação de linguagens como C, JavaScript e TypeScript.
+            </p>
+
+            <p className="mt-4 text-sm leading-relaxed text-foreground">
+              Atualmente, atuo remotamente como analista de dados e desenvolvedor, enquanto curso Ciência de Dados na 
+              Universidade Federal de Viçosa, buscando a cada dia mais o conhecimento.
             </p>
           </div>
 

@@ -12,15 +12,15 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
         <Link href="/" className="flex items-center gap-3">
-          <Image
-            src="/logo.svg"
+          {/* <Image
+            src="/public/vercel.svg"
             alt="Logo"
             width={32}
             height={32}
             className="rounded-md"
-          />
+          /> */}
           <span className="font-display text-lg font-semibold tracking-tight">
-            Seu Nome
+            Pedro Ladeira
           </span>
         </Link>
 

@@ -22,8 +22,8 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Seu Nome — Portfólio",
-  description: "Portfólio de Seu Nome, desenvolvedor(a) de software.",
+  title: "Pedro Ladeira — Portfólio",
+  description: "Portfólio de Pedro Ladeira, desenvolvedor fullstack e analista de dados.",
 };
 
 export default function RootLayout({

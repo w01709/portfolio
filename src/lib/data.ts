@@ -12,26 +12,25 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "projeto-um",
-    title: "Nome do Projeto 1",
-    summary: "Uma frase curta explicando o que esse projeto resolve.",
+    slug: "trabalho-indices-poder-compra",
+    title: "Quanto vale o dinheiro nas capitais brasileiras?",
+    summary: "Uma análise do poder de compra nas 26 capitais brasileiras.",
     description:
-      "Descrição mais completa do projeto: o problema, a solução, as decisões técnicas que valem destaque e o resultado final.",
-    stack: ["Next.js", "TypeScript", "Tailwind"],
+      "Evolução do custo da cesta básica alimentar nas capitais brasileiras (2006–2025), com análise de taxas de variação, índices de preços e deflacionamento.",
+    stack: ["R", "Python"],
     year: "2026",
-    role: "Full-stack",
-    liveUrl: "https://exemplo.com",
-    repoUrl: "https://github.com/seu-usuario/projeto-um",
+    role: "Data Science",
+    repoUrl: "https://github.com/w01709/trabalho-indices-poder-compra",
   },
   {
-    slug: "projeto-dois",
-    title: "Nome do Projeto 2",
-    summary: "Outra frase curta explicando o projeto.",
-    description: "Descrição completa do segundo projeto aqui.",
-    stack: ["React", "Node.js", "PostgreSQL"],
+    slug: "programacao-competitiva",
+    title: "Programação Competitiva",
+    summary: "Lista de exercícios corrigidos de programação competitiva.",
+    description: "Variados exercícios de programação competitiva retirados do LeetCode e Neps Academy corrigidos e com comentários.",
+    stack: ["C", "C++"],
     year: "2025",
-    role: "Backend",
-    repoUrl: "https://github.com/seu-usuario/projeto-dois",
+    role: "Competitive Programming",
+    repoUrl: "https://github.com/w01709/programacao-competitiva",
   },
 ];
 
@@ -42,8 +41,8 @@ export type SocialLink = {
 };
 
 export const socialLinks: SocialLink[] = [
-  { name: "GitHub", href: "https://github.com/seu-usuario", icon: "github" },
-  { name: "LinkedIn", href: "https://linkedin.com/in/seu-usuario", icon: "linkedin" },
-  { name: "Instagram", href: "https://instagram.com/seu-usuario", icon: "instagram" },
-  { name: "E-mail", href: "mailto:voce@email.com", icon: "mail" },
+  { name: "GitHub", href: "https://github.com/w01709", icon: "github" },
+  { name: "LinkedIn", href: "https://linkedin.com/in/pedroladeiradev", icon: "linkedin" },
+  { name: "Instagram", href: "https://instagram.com/dsl.pedro", icon: "instagram" },
+  { name: "E-mail", href: "mailto:pedrodasilvaladeira5@gmail.com", icon: "mail" },
 ];

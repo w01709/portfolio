@@ -15,7 +15,7 @@ export default function Footer() {
     <footer className="border-t border-border">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-4 px-6 py-8 sm:flex-row sm:justify-between">
         <p className="font-mono text-xs text-muted">
-          © {new Date().getFullYear()} Seu Nome
+          © {new Date().getFullYear()} Pedro Ladeira
         </p>
 
         <div className="flex items-center gap-4">
